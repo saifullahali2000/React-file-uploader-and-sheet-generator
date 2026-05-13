@@ -1,0 +1,21 @@
+# Environment variables
+.env
+
+# Google credentials
+service_account.json
+google_oauth.json
+client_secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+venv/
+.venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
